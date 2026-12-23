@@ -8,6 +8,7 @@ Construyo productos completos, desde la interfaz hasta la base de datos. En móv
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Ver_web-1D6B47?logo=githubpages&logoColor=white)](https://pabloromancalero.github.io/Portfolio/)
 [![Repositorios](https://img.shields.io/badge/GitHub-Repositorios-181717?logo=github&logoColor=white)](https://github.com/PabloRomanCalero?tab=repositories)
+[![WakaTime](https://wakatime.com/badge/user/018bd98f-62a3-4897-a290-7dcc44bbe826.svg)](https://wakatime.com/@018bd98f-62a3-4897-a290-7dcc44bbe826)
 
 ---
 
