@@ -43,6 +43,11 @@ Desarrollo en Python módulos a medida para Odoo 17. El código es privado.
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?logo=stripe&logoColor=white)
 ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?logo=googlemaps&logoColor=white)
 
+**Herramientas**
+
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+
 ## Proyectos
 
 | Proyecto | Qué hace | Hecho con |
