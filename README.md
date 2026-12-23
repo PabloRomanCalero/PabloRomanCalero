@@ -12,7 +12,7 @@ Desarrollo aplicaciones móviles y web, y módulos a medida para Odoo, desde Val
 
 ### Odoo en AC Fluid Automatización S.L.
 
-*Julio de 2025 – actualidad · Prácticas: abril – junio de 2025*
+*Desde el 14 de julio de 2025*
 
 Desarrollo en Python módulos a medida para Odoo 17. El código es privado.
 
