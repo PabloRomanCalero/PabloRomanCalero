@@ -1,8 +1,22 @@
 # Pablo Román
 
-Desarrollo aplicaciones móviles y web desde Valencia, España. Me encargo del producto completo, desde la interfaz hasta la base de datos.
+Desarrollo aplicaciones móviles y web, y módulos a medida para Odoo, desde Valencia, España. Me encargo del producto completo, desde la interfaz hasta la base de datos.
 
 **[Ver mi portfolio →](https://pabloromancalero.github.io/Portfolio/)**
+
+## ERP
+
+![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+
+### Odoo en dm-integrations
+
+Desarrollo en Python módulos a medida para Odoo 17, en repositorios privados.
+
+- **CRM:** oportunidades, visitas comerciales y su relación con los presupuestos
+- **Ventas y compras:** cálculo de márgenes y costes, y control de precios y fechas pendientes
+- **Inventario:** recepciones y entregas
 
 ## Móvil
 
