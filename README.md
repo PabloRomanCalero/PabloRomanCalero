@@ -1,22 +1,32 @@
-# Pablo Román
+# Hola, soy Pablo 👋
 
-**Desarrollo de aplicaciones móviles y web** · Flutter · Laravel · Supabase
+**Desarrollo de aplicaciones móviles y web**
 
-Construyo productos completos, desde la interfaz hasta la base de datos: apps móviles con Flutter y Supabase, y aplicaciones web con Laravel y JavaScript.
+Construyo productos completos, desde la interfaz hasta la base de datos. En móvil trabajo sobre todo con Flutter y Supabase; en web, con Laravel y JavaScript.
 
-**[Ver mi portfolio](https://pabloromancalero.github.io/Portfolio/)**
+🌐 **Portfolio: [pabloromancalero.github.io/Portfolio](https://pabloromancalero.github.io/Portfolio/)**
 
-## Proyectos destacados
+[![Portfolio](https://img.shields.io/badge/Portfolio-Ver_web-1D6B47?logo=githubpages&logoColor=white)](https://pabloromancalero.github.io/Portfolio/)
+[![Repositorios](https://img.shields.io/badge/GitHub-Repositorios-181717?logo=github&logoColor=white)](https://github.com/PabloRomanCalero?tab=repositories)
 
-| Proyecto | Qué es | Tecnologías |
-| --- | --- | --- |
-| [**trueq**](https://github.com/PabloRomanCalero/trueq) | App móvil de intercambio de productos, con descubrimiento por tarjetas deslizables, chat en tiempo real y notificaciones push | Flutter, Dart, Supabase, Google Maps |
-| [**Chicverse**](https://github.com/PabloRomanCalero/ChicverseTFG) | Tienda de moda y red social en una sola web: los likes en tus publicaciones se convierten en descuentos (TFG) | Laravel, PHP, JavaScript, MySQL, Stripe |
-| [**Beaver Siege**](https://github.com/PabloRomanCalero/Beaver-Siege) | Juego 2D de supervivencia por oleadas con niveles de dificultad | Unity 6, C# |
+---
 
-## Tecnologías
+### 🚀 Proyectos
 
-- **Móvil:** Flutter, Dart, GetX
-- **Web:** PHP, Laravel, JavaScript, HTML, CSS, Astro
-- **Datos y backend:** Supabase, PostgreSQL, MySQL, API REST
-- **Videojuegos:** Unity, C#
+- **[trueq](https://github.com/PabloRomanCalero/trueq)**: app móvil para intercambiar productos entre particulares. Se descubren deslizando tarjetas, e incluye chat en tiempo real, notificaciones push y mapas. Hecha con Flutter y Supabase.
+- **[Chicverse](https://github.com/PabloRomanCalero/ChicverseTFG)**: tienda de moda y red social en una sola web, donde los likes de tus publicaciones se convierten en descuentos. Mi TFG, hecho con Laravel, JavaScript y MySQL.
+- **[Beaver Siege](https://github.com/PabloRomanCalero/Beaver-Siege)**: juego 2D de supervivencia por oleadas con varios niveles de dificultad. Hecho con Unity 6 y C#.
+
+---
+
+### 🧠 Tecnologías
+
+| Área | Tecnologías |
+| --- | --- |
+| **Móvil** | Flutter, Dart, GetX, Rive |
+| **Web** | JavaScript, HTML, CSS, Blade, Astro |
+| **Backend** | Laravel, Supabase, API REST |
+| **Bases de datos** | PostgreSQL, MySQL |
+| **Integraciones** | Stripe, Google Maps, OneSignal |
+| **Videojuegos** | Unity |
+| **Lenguajes** | Dart, PHP, JavaScript, C# |
